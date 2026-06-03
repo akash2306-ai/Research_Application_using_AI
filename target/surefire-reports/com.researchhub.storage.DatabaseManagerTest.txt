@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: com.researchhub.storage.DatabaseManagerTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.584 s <<< FAILURE! -- in com.researchhub.storage.DatabaseManagerTest
+com.researchhub.storage.DatabaseManagerTest.testDumpRealDb -- Time elapsed: 0.111 s <<< ERROR!
+javax.crypto.AEADBadTagException: Tag mismatch
+	at java.base/com.sun.crypto.provider.GaloisCounterMode$GCMDecrypt.doFinal(GaloisCounterMode.java:1505)
+	at java.base/com.sun.crypto.provider.GaloisCounterMode.engineDoFinal(GaloisCounterMode.java:402)
+	at java.base/javax.crypto.Cipher.doFinal(Cipher.java:2260)
+	at com.researchhub.security.EncryptionUtils.decrypt(EncryptionUtils.java:100)
+	at com.researchhub.storage.DatabaseManager.getAllAIAccounts(DatabaseManager.java:335)
+	at com.researchhub.storage.DatabaseManagerTest.testDumpRealDb(DatabaseManagerTest.java:84)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+

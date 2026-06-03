@@ -1,0 +1,5 @@
+# Created at 2026-06-03T15:21:16.174
+Boot Manifest-JAR contains absolute paths in classpath 'D:\GitHub Repos\Research_Application_using_AI\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

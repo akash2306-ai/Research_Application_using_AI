@@ -1,0 +1,3 @@
+com\researchhub\storage\DatabaseManagerTest.class
+com\researchhub\security\EncryptionUtilsTest.class
+com\researchhub\uploads\FileParserTest.class

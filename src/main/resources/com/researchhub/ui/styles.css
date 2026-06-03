@@ -1,0 +1,214 @@
+/* ResearchHub AI Premium Stylesheet */
+
+.root {
+    -fx-font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    -fx-background-color: #f7f9fc;
+    -fx-text-fill: #2c3e50;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent #eef2f5 transparent transparent;
+    -fx-border-width: 1px;
+    -fx-padding: 16px;
+}
+
+.sidebar-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a73e8;
+    -fx-padding: 0 0 16 0;
+}
+
+.search-field {
+    -fx-background-color: #f1f3f4;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 12px;
+    -fx-text-fill: #3c4043;
+    -fx-prompt-text-fill: #80868b;
+}
+.search-field:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #1a73e8;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8px;
+}
+
+.sidebar-list {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.sidebar-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 10px 12px;
+    -fx-text-fill: #3c4043;
+    -fx-background-radius: 6px;
+    -fx-margin: 2px 0;
+}
+
+.sidebar-list .list-cell:filled:hover {
+    -fx-background-color: #f1f3f4;
+    -fx-text-fill: #1a73e8;
+    -fx-cursor: hand;
+}
+
+.sidebar-list .list-cell:filled:selected {
+    -fx-background-color: #e8f0fe;
+    -fx-text-fill: #1a73e8;
+    -fx-font-weight: 600;
+}
+
+/* Center Panel (Chat Workspace) */
+.workspace-header {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent transparent #eef2f5 transparent;
+    -fx-border-width: 1px;
+    -fx-padding: 12px 24px;
+}
+
+.mode-selector {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dadce0;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 6px 12px;
+}
+
+.chat-area {
+    -fx-background-color: #f8fafc;
+}
+
+/* Message Bubbles */
+.message-bubble {
+    -fx-background-radius: 12px;
+    -fx-padding: 16px;
+    -fx-max-width: 750px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.03), 8, 0, 0, 2);
+}
+
+.user-bubble {
+    -fx-background-color: #1a73e8;
+    -fx-text-fill: #ffffff;
+}
+
+.system-bubble {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #eef2f5;
+    -fx-border-width: 1px;
+    -fx-text-fill: #3c4043;
+}
+
+.consensus-header {
+    -fx-background-color: linear-gradient(to right, #e8f0fe, #ffffff);
+    -fx-border-color: #1a73e8;
+    -fx-border-width: 0 0 0 4px;
+    -fx-padding: 8px 12px;
+    -fx-margin: 0 0 12 0;
+}
+
+/* Right Panel (Dashboard) */
+.dashboard {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent transparent transparent #eef2f5;
+    -fx-border-width: 1px;
+    -fx-padding: 16px;
+}
+
+.dashboard-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3c4043;
+    -fx-padding: 0 0 16 0;
+}
+
+/* Colored Status Indicators */
+.status-paid {
+    -fx-background-color: #e2fbe8;
+    -fx-text-fill: #1e7e34;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 8px;
+    -fx-background-radius: 4px;
+}
+
+.status-free {
+    -fx-background-color: #e8f0fe;
+    -fx-text-fill: #1a73e8;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 8px;
+    -fx-background-radius: 4px;
+}
+
+.status-expired {
+    -fx-background-color: #fce8e6;
+    -fx-text-fill: #c5221f;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 8px;
+    -fx-background-radius: 4px;
+}
+
+/* Buttons */
+.btn-primary {
+    -fx-background-color: #1a73e8;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+.btn-primary:hover {
+    -fx-background-color: #1557b0;
+}
+
+.btn-secondary {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dadce0;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-text-fill: #3c4043;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+.btn-secondary:hover {
+    -fx-background-color: #f8f9fa;
+}
+
+/* Floating Input Box */
+.input-box-container {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #eef2f5;
+    -fx-border-radius: 24px;
+    -fx-background-radius: 24px;
+    -fx-padding: 6px 12px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 10, 0, 0, 4);
+}
+
+.prompt-textarea {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 8px;
+    -fx-text-fill: #3c4043;
+}
+
+/* Custom Scrollbars */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+.scroll-pane .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-width: 6px;
+}
+.scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: #dadce0;
+    -fx-background-radius: 3px;
+}
+.scroll-pane .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #bdc1c6;
+}
